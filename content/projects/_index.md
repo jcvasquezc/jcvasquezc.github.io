@@ -15,7 +15,7 @@ sections:
   - block: collection
     content:
       title: Selected Projects
-      text: A selection of the research projects I have worked on, with my role, period and funder. Speech-based health assessment, which started with TAPAS, remains an active line of my work (see my 2026 papers on syllable stress in pathological and second-language speech).
+      text: A selection of the research projects I have worked on, with my role, period and funder. They span healthcare, security, industry and human–computer interaction.
       count: 0  # 0 displays all projects. (Change to a specific number like 12 or 20 if you prefer a limit).
       filters:
         folders:

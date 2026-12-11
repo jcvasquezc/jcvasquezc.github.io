@@ -14,9 +14,9 @@ status:
   icon: "☕️"
 role: Associate Researcher in Speech AI
 bio: |
-  I'm an Associate Researcher at <a href="https://www.vicomtech.org/en" target="_blank" rel="noopener noreferrer">Vicomtech</a> working on speech technology for real-world conditions: atypical and disordered voices, noisy industrial environments, under-resourced languages such as Basque, and adversarial attacks.
-  My work follows the voice from what is said (multilingual ASR) to how it is said (emotion and expressive avatars), who says it (anti-spoofing and speaker verification), and what it reveals about health (biomarkers for Parkinson's and Alzheimer's disease).
-  I did my PhD between <a href="https://www.udea.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Antioquia</a> and the <a href="https://lme.tf.fau.de/" target="_blank" rel="noopener noreferrer">Pattern Recognition Lab at FAU Erlangen-Nürnberg</a>, and I have worked on these topics in both academia and industry.
+  I'm an AI researcher and Associate Researcher at <a href="https://www.vicomtech.org/en" target="_blank" rel="noopener noreferrer">Vicomtech</a> (since 2022). I build machine learning systems that work reliably on real-world human data, from speech and language to biomedical signals.
+  Much of my work so far has focused on speech: multilingual speech recognition, emotion-aware avatars, voice anti-spoofing and speaker verification, and speech-based biomarkers for Parkinson's and Alzheimer's disease. I'm increasingly interested in large language models and trustworthy AI, and in applying them to cybersecurity, healthcare and pharma.
+  I completed a joint PhD in machine learning between <a href="https://www.udea.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Antioquia</a> and the <a href="https://lme.tf.fau.de/" target="_blank" rel="noopener noreferrer">Pattern Recognition Lab at FAU Erlangen-Nürnberg</a> (2018–2022), and have more than 9 years of experience across academia and industry.
 
 affiliations:
   - name: Vicomtech Foundation
