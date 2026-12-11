@@ -172,6 +172,7 @@ sections:
       show_read_time: false
       view: article-grid
       columns: 3
+  # Column 1: Recent News (38% width)
   - block: collection
     id: news
     content:
@@ -196,5 +197,71 @@ sections:
       show_read_time: false
       spacing:
         padding: ['20px', '0', '20px', '0']
+
+  # Column 2: LinkedIn Highlights (62% width)
+  - block: markdown
+    content:
+      title: 'Highlights'
+      text: |-
+        <style>
+          /* 1. Mobile padding (prevents content from touching the screen edges on phones) */
+          #news,
+          .linkedin-col {
+            box-sizing: border-box !important;
+            padding-left: 1.5rem !important;
+            padding-right: 1.5rem !important;
+          }
+
+          @media (min-width: 1024px) {
+            /* 2. Left column (News) */
+            #news {
+              width: 50% !important;
+              float: left !important;
+              clear: none !important;
+              /* Distance from the left page border */
+              padding-left: 12rem !important;
+              /* Gap between News and LinkedIn */
+              padding-right: 1.5rem !important;
+            }
+
+            /* 3. Right column (LinkedIn) */
+            .linkedin-col {
+              width: 50% !important;
+              float: left !important;
+              clear: none !important;
+              /* Gap between News and LinkedIn */
+              padding-left: 1.5rem !important;
+              /* Distance from the right page border */
+              padding-right: 12rem !important;
+            }
+
+            /* Prevent Hugo Blox from restricting embed width */
+            .linkedin-col .prose,
+            .linkedin-col [class*="max-w-"] {
+              max-width: 100% !important;
+              width: 100% !important;
+            }
+
+            /* Clear the float for the section directly below */
+            .linkedin-col + section {
+              clear: both !important;
+            }
+          }
+        </style>
+        <div class="not-prose w-full">
+          <div class="space-y-4 max-h-[620px] overflow-y-auto pr-2 w-full">
+            <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7520838311318372352?collapsed=1" height="545" width="95%" frameborder="0" allowfullscreen title="Publicación integrada"></iframe>
+            <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7503105834009214976?collapsed=1" height="635" width="95%" frameborder="0" allowfullscreen title="Publicación integrada"></iframe>
+            <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7459518964558278656?collapsed=1" height="630" width="95%" frameborder="0" allowfullscreen title="Publicación integrada"></iframe>
+          </div>
+          <p class="mt-4 text-center">
+            <a class="text-primary-600 hover:underline font-medium" href="https://www.linkedin.com/in/jcvasquezc/recent-activity/all/">See more on LinkedIn →</a>
+          </p>
+        </div>
+    design:
+      columns: '1'
+      spacing:
+        padding: ['20px', '0', '20px', '0']
+      css_class: 'linkedin-col'
 
 ---
