@@ -31,6 +31,7 @@ sections:
       columns: '1'
       css_class: 'skills-3col max-w-6xl mx-auto px-4 clear-both'
   - block: resume-awards
+    id: awards
     content:
       title: Awards
       username: me

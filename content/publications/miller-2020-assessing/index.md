@@ -4,12 +4,12 @@ authors:
 - Gabriel F Miller
 - me
 - Elmar Nöth
-date: '2020-01-01'
+date: '2020-09-01'
 publishDate: '2026-08-10T10:22:36.482597Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'International Conference on Text, Speech, and Dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 tags:
 - Parkinson's Disease

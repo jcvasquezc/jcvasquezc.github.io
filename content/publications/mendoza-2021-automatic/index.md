@@ -26,4 +26,6 @@ abstract: "Imprecise articulation has a negative impact on speech intelligibilit
 links:
 - type: pdf
   url: "https://repository.uantwerpen.be/docman/irua/fd00ab/179720.pdf"
+projects:
+- TAPAS
 ---

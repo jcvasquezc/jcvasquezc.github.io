@@ -9,12 +9,12 @@ authors:
 - Jan Rusz
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
-date: '2019-01-01'
+date: '2019-10-01'
 publishDate: '2026-08-10T10:22:36.569636Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Iberoamerican congress on pattern recognition'
+  name: "Iberoamerican Congress on Pattern Recognition (CIARP)"
 
 tags:
 - Parkinson's Disease

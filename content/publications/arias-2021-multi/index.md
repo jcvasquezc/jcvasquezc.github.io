@@ -8,7 +8,7 @@ authors:
 - Elmar Nöth
 - Juan Rafael Orozco-Arroyave
 - Maria Schuster
-date: '2021-01-01'
+date: '2021-05-01'
 publishDate: '2026-08-10T10:22:36.189367Z'
 publication_types:
 - article-journal
@@ -25,4 +25,6 @@ abstract: "Time–frequency representations of the speech signals provide dynami
 links:
 - type: pdf
   url: "https://link.springer.com/content/pdf/10.1007/s10044-020-00921-5.pdf"
+projects:
+- TAPAS
 ---

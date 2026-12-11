@@ -15,7 +15,7 @@ project_facts:
   funding: "Basque Government · HAZITEK"
 ---
 
-> **At a glance:** Principal Investigator for Vicomtech and technical co-director · Since Sep 2023 · Basque Government · HAZITEK
+> **At a glance:** Principal Investigator for Vicomtech and technical co-director · Project: Since Sep 2023 · Basque Government · HAZITEK
 
 The **ANIMEX** project focused on the research and development of artificial intelligence technologies to automate the creation of highly expressive and natural 3D virtual characters. Its core objective was to enable avatars to reflect emotional states and modulate facial expressions and lip synchronization directly from an actor's speech signal, eliminating intrusive head-mounted camera (HMC) systems while integrating full-body pose and motion via motion capture (MoCap) suits.
 

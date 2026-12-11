@@ -12,7 +12,7 @@ publishDate: '2026-08-10T10:22:36.305120Z'
 publication_types:
 - article-journal
 publication:
-  name: 'Revista Facultad de Ingeniería'
+  name: "Revista Facultad de Ingeniería Universidad de Antioquia"
 
 tags:
 - Parkinson's Disease

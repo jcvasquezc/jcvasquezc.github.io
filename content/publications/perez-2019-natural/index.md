@@ -6,12 +6,12 @@ authors:
 - Martin Strauss
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
-date: '2019-01-01'
+date: '2019-08-01'
 publishDate: '2026-08-10T10:22:36.522295Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'International Conference on Text, Speech, and Dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 tags:
 - Parkinson's Disease

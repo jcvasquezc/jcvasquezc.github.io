@@ -4,7 +4,7 @@ authors:
 - me
 - Haritz Arzelus
 - Aitor Álvarez
-date: "2026-05-03"
+date: '2026-09-01'
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2026-09-07T10:22:36.318647Z"
@@ -21,7 +21,7 @@ peer_reviewed: true
 open_access: false
 
 publication:
-  name: 'International Conference on Text, Speech, and Dialogue (TSD) 2026'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 
 funding:
@@ -89,6 +89,8 @@ image:
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: ""
+projects:
+- IKASPROD
 ---
 <!-- 
 This work is driven by the results in my [previous paper](/publications/conference-paper/) on LLMs.

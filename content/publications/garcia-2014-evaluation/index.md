@@ -12,7 +12,7 @@ publishDate: '2026-08-10T10:22:36.768853Z'
 publication_types:
 - paper-conference
 publication:
-  name: '2014 XIX Symposium on Image, Signal Processing and Artificial Vision'
+  name: "Symposium on Signal Processing, Images and Artificial Vision (STSIVA)"
 
 tags:
 - Speech Enhancement

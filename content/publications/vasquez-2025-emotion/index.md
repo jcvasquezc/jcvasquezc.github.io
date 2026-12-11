@@ -8,12 +8,12 @@ authors:
 - Jone López
 - Aitor Álvarez
 - Egoitz Rodriguez-Olea
-date: '2025-01-01'
+date: '2025-08-01'
 publishDate: '2026-08-10T10:22:36.318647Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'International Conference on Text, Speech, and Dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 peer_reviewed: true
 
 funding:
@@ -46,4 +46,6 @@ links:
 
 project:
  - ANIMEX
+projects:
+- ANIMEX
 ---

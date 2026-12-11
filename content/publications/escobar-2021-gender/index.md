@@ -4,12 +4,12 @@ authors:
 - Daniel Escobar-Grisales
 - me
 - Juan Rafael Orozco-Arroyave
-date: '2021-01-01'
+date: '2021-09-01'
 publishDate: '2026-08-10T10:22:36.469429Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Workshop on Engineering Applications'
+  name: "Workshop on Engineering Applications (WEA)"
 hugoblox:
   ids:
     doi: 10.1007/978-3-030-86702-7_15

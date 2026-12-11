@@ -12,7 +12,7 @@ publishDate: '2026-08-10T10:22:36.725910Z'
 publication_types:
 - chapter
 publication:
-  name: 'Recent advances in nonlinear speech processing'
+  name: "Recent Advances in Nonlinear Speech Processing"
 
 tags:
 - Emotion Recognition

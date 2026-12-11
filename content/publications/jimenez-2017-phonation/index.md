@@ -5,12 +5,12 @@ authors:
 - me
 - Juan Rafael Orozco-Arroyave
 - Pedro Gomez-Vilda
-date: '2017-01-01'
+date: '2017-05-01'
 publishDate: '2026-08-10T10:22:36.656712Z'
 publication_types:
 - paper-conference
 publication:
-  name: "International Work-Conference on the Interplay Between Natural and Artificial Computation"
+  name: "International Work-Conference on the Interplay Between Natural and Artificial Computation (IWINAC)"
 tags:
 - Parkinson's Disease
 - Cleft Lip & Palate

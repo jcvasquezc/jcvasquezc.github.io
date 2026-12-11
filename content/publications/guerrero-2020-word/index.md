@@ -21,4 +21,6 @@ abstract: "Alzheimer's Disease (AD) is a progressive neurodegenerative disorder 
 links:
 - type: pdf
   url: "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1387/1456"
+projects:
+- TAPAS
 ---

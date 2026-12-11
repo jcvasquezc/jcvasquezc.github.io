@@ -7,7 +7,7 @@ authors:
 - Haritz Arzelus
 - Aitor Álvarez
 - Santiago A. Moreno-Acevedo
-date: '2025-01-01'
+date: '2025-11-01'
 publishDate: '2026-08-10T10:22:36.105898Z'
 publication_types:
 - article-journal
@@ -29,6 +29,6 @@ hugoblox:
 links: 
 - type: source
   url: https://www.sciencedirect.com/science/article/pii/S0885230825001305
-
-
+projects:
+- IKASPROD
 ---

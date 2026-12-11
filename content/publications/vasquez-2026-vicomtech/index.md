@@ -93,6 +93,8 @@ image:
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: ""
+projects:
+- IKASPROD
 ---
 <!-- 
 This work is driven by the results in my [previous paper](/publications/conference-paper/) on LLMs.

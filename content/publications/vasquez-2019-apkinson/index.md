@@ -17,12 +17,12 @@ authors:
 - Juan Rafael Orozco-Arroyave
 - Björn Eskofier
 - Elmar Nöth
-date: '2019-01-01'
+date: '2019-09-01'
 publishDate: '2026-08-10T10:22:36.549437Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Proc. Interspeech 2019'
+  name: "Interspeech"
 
 tags:
 - Parkinson's Disease

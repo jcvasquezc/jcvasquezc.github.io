@@ -22,4 +22,6 @@ hugoblox:
 links:
 - type: pdf
   url: "https://zenodo.org/api/records/3687305/files/SpeechComm.pdf/content"
+projects:
+- TAPAS
 ---

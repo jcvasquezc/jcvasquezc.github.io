@@ -7,12 +7,12 @@ authors:
 - Jesús Francisco Vargas-Bonilla
 - Luis David Avendaño-Valencia
 - Elmar Nöth
-date: '2015-01-01'
+date: '2015-12-01'
 publishDate: '2026-08-10T10:22:36.741017Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Text, Speech, and Dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 tags:
 - Emotion Recognition

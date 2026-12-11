@@ -11,7 +11,7 @@ publishDate: '2026-08-10T10:22:36.528926Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Proc. Interspeech 2019'
+  name: "Interspeech"
 
 tags:
 - Pathological Speech Processing
@@ -21,4 +21,6 @@ hugoblox:
 links:
 - type: pdf
   url: "https://www.isca-archive.org/interspeech_2019/klumpp19_interspeech.pdf"
+projects:
+- TAPAS
 ---

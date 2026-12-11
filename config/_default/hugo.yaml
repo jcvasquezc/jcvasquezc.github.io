@@ -23,6 +23,10 @@ removePathAccents: true
 
 cascade:
   - target:
+      kind: page
+    params:
+      reading_time: false
+  - target:
       path: /slides/**
       kind: page
     outputs: [HTML, present]

@@ -13,7 +13,7 @@ publishDate: '2026-08-10T10:22:36.761808Z'
 publication_types:
 - paper-conference
 publication:
-  name: '2014 International Carnahan Conference on Security Technology (ICCST)'
+  name: "International Carnahan Conference on Security Technology (ICCST)"
 
 tags:
 - Emotion Recognition

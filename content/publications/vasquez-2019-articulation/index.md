@@ -8,12 +8,12 @@ authors:
 - Juan Rafael Orozco-Arroyave
 - Sridhar Krishnan
 - Elmar Nöth
-date: '2019-01-01'
+date: '2019-10-01'
 publishDate: '2026-08-10T10:22:36.563013Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Iberoamerican Congress on Pattern Recognition'
+  name: "Iberoamerican Congress on Pattern Recognition (CIARP)"
 
 
 tags:

@@ -12,7 +12,7 @@ publishDate: '2026-08-10T10:22:36.276443Z'
 publication_types:
 - article-journal
 publication:
-  name: 'IEEE journal of biomedical and health informatics'
+  name: "IEEE Journal of Biomedical and Health Informatics"
 
 peer_reviewed: true
 open_access: true
@@ -41,7 +41,8 @@ hugoblox:
 links: 
 - type: source
   url: "https://ieeexplore.ieee.org/document/8444654/keywords#keywords"
-- type: zeonodo
+- type: custom
+  label: Zenodo
   url: https://zenodo.org/records/3687948
 
 projects:

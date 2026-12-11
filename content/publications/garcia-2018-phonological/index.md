@@ -7,12 +7,12 @@ authors:
 - Juan Rafael Orozco-Arroyave
 - Milos Cernak
 - Elmar Nöth
-date: '2018-01-01'
+date: '2018-09-01'
 publishDate: '2026-08-10T10:22:36.595843Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'International conference on text, speech, and dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 tags:
 - Parkinson's Disease

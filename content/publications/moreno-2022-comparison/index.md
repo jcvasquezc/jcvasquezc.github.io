@@ -5,12 +5,12 @@ authors:
 - Santiago A. Moreno-Acevedo
 - me
 - Juan Rafael Orozco-Arroyave
-date: '2022-01-01'
+date: '2022-11-01'
 publishDate: '2026-08-10T10:22:36.400846Z'
 publication_types:
 - paper-conference
 publication:
-  name: "Applied Computer Sciences in Engineering: 9th Workshop on Engineering Applications, WEA 2022, Bogotá, Colombia, November 30--December 2, 2022, Proceedings"
+  name: "Workshop on Engineering Applications (WEA)"
 tags:
 - Natural Language Processing
 - Named Entity Recognition

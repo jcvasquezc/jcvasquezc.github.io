@@ -13,7 +13,7 @@ publishDate: '2026-08-10T10:22:36.476049Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'INTERSPEECH'
+  name: "Interspeech"
 
 tags:
 - COVID

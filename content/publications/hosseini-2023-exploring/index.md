@@ -5,12 +5,12 @@ authors:
 - me
 - Christoph Schommer
 - Elmar Nöth
-date: '2023-01-01'
+date: '2023-08-01'
 publishDate: '2026-08-10T10:22:36.380463Z'
 publication_types:
 - paper-conference
 publication:
-  name: '20th International Congress of the Phonetic Sciences (ICPhS 2023)'
+  name: "International Congress of Phonetic Sciences (ICPhS)"
 
 tags:
 - Parkinson's Disease

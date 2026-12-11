@@ -12,7 +12,7 @@ publishDate: '2026-08-10T10:22:36.747918Z'
 publication_types:
 - paper-conference
 publication:
-  name: '2015 Symposium on Image, Signal Processing and Artificial Vision'
+  name: "Symposium on Signal Processing, Images and Artificial Vision (STSIVA)"
 
 tags:
 - Emotion Recognition

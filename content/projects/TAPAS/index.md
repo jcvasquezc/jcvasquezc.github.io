@@ -12,11 +12,12 @@ tags:
   - Digital Biomarkers
 project_facts:
   period: "Nov 2017 – Sep 2022"
-  role: "Marie Skłodowska-Curie Early-Stage Researcher (FAU Erlangen-Nürnberg, 2018–2021)"
+  involvement: "Apr 2018 – May 2021 (Early-Stage Researcher at FAU)"
+  role: "Marie Skłodowska-Curie Early-Stage Researcher, FAU Erlangen-Nürnberg"
   funding: "EU Horizon 2020 MSCA-ITN · €3.9M"
 ---
 
-> **At a glance:** Marie Skłodowska-Curie Early-Stage Researcher (FAU Erlangen-Nürnberg, 2018–2021) · Nov 2017 – Sep 2022 · EU Horizon 2020 MSCA-ITN · €3.9M
+> **At a glance:** Marie Skłodowska-Curie Early-Stage Researcher, FAU Erlangen-Nürnberg · Project: Nov 2017 – Sep 2022 · My involvement: Apr 2018 – May 2021 (Early-Stage Researcher at FAU) · EU Horizon 2020 MSCA-ITN · €3.9M
 
 There is an increasing number of people across Europe with debilitating speech pathologies (e.g., due to stroke, Parkinson's disease, or ALS). These groups face communication problems that can lead to social exclusion, and they are now being further marginalized by a new wave of consumer speech technology that is rarely robust to atypical speech. 
 

@@ -17,11 +17,12 @@ publications:
   - psaltis-2023-fostering
 project_facts:
   period: "Jun 2020 – Nov 2023"
+  involvement: "Jul 2022 – Nov 2023 (after joining Vicomtech)"
   role: "Lead for multilingual speech recognition and keyword spotting (Vicomtech)"
   funding: "EU Horizon 2020 · €6.8M EU funding"
 ---
 
-> **At a glance:** Lead for multilingual speech recognition and keyword spotting (Vicomtech) · Jun 2020 – Nov 2023 · EU Horizon 2020 · €6.8M EU funding
+> **At a glance:** Lead for multilingual speech recognition and keyword spotting (Vicomtech) · Project: Jun 2020 – Nov 2023 · My involvement: Jul 2022 – Nov 2023 (after joining Vicomtech) · EU Horizon 2020 · €6.8M EU funding
 
 GRACE aimed to equip European law enforcement agencies (LEAs) with advanced analytical and investigative capabilities to respond to the spread of online child sexual exploitation material (CSEM). 
 

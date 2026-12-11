@@ -10,7 +10,7 @@ publishDate: '2026-08-10T10:22:36.269816Z'
 publication_types:
 - article-journal
 publication:
-  name: 'Journal of communication disorders'
+  name: "Journal of Communication Disorders"
 
 tags:
 - Parkinson's Disease

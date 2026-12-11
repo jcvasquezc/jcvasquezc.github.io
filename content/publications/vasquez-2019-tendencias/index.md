@@ -7,7 +7,7 @@ publishDate: '2026-08-10T10:22:36.243334Z'
 publication_types:
 - article-journal
 publication:
-  name: 'REVISTA DE LA FACULTAD DE CIENCIAS FARMACÉUTICAS Y ALIMENTARIAS'
+  name: "Vitae: Revista de la Facultad de Ciencias Farmacéuticas y Alimentarias"
 links:
 - type: source
   url: "https://doi.org/10.17533/udea.vitae.340425"

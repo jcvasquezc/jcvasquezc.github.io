@@ -23,4 +23,6 @@ hugoblox:
 links:
 - type: pdf
   url: "https://www.isca-archive.org/interspeech_2019/rueda19_interspeech.pdf"
+projects:
+- TAPAS
 ---

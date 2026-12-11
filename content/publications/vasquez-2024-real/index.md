@@ -9,12 +9,12 @@ authors:
 - Jone López
 - Egoitz Rodriguez
 - Aitor Álvarez
-date: '2024-01-01'
+date: '2024-10-01'
 publishDate: '2026-08-10T10:22:36.367074Z'
 publication_types:
 - paper-conference
 publication:
-  name: "Proceedings of the 7th International Conference on Natural Language and Speech Processing (ICNLSP 2024)"
+  name: "International Conference on Natural Language and Speech Processing (ICNLSP)"
 tags:
   - Facial avatar animation
   - Talking head generation
@@ -24,4 +24,6 @@ abstract: "The evolution of virtual spaces and live events demands sophisticated
 links:
 - type: source
   url: "https://aclanthology.org/2024.icnlsp-1.13/"
+projects:
+- ANIMEX
 ---

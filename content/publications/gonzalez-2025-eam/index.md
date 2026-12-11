@@ -7,12 +7,12 @@ authors:
 - Aritz Lasarguren
 - Jone López
 - Egoitz Rodriguez-Olea
-date: '2025-01-01'
+date: '2025-09-01'
 publishDate: '2026-08-10T10:22:36.325329Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'SEPLN-PD'
+  name: "SEPLN Projects and Demonstrations (SEPLN-PD)"
 
 tags:
 - Emotion Recognition

@@ -1,6 +1,7 @@
 {{/* LOCAL OVERRIDE of HugoBlox kit 61f41d3667f1 views/card.html.
-     Adds an optional project facts line (front matter `project_facts: {period, role, funding}`)
-     under the summary, and shows `project.period` instead of the page date.
+     Adds an optional project facts line (front matter `project_facts: {period, involvement, role, funding}`)
+     under the summary (and hides the page date for projects), and shows a co-author's
+     real name instead of a slug when they have no author profile.
      Re-copy from the kit and re-apply when upgrading HugoBlox. */}}
 {{ $item := .item }}
 
@@ -150,9 +151,9 @@
       {{ with $item.Params.project_facts }}{{ if reflect.IsMap . }}
       <div class="space-y-1 text-sm text-zinc-700 dark:text-zinc-300">
         {{ with .role }}<p class="m-0"><span class="font-semibold">Role:</span> {{ . }}</p>{{ end }}
-        {{ if or .period .funding }}
-        <p class="m-0 text-zinc-500 dark:text-zinc-400">{{ with .period }}{{ . }}{{ end }}{{ if and .period .funding }} · {{ end }}{{ with .funding }}{{ . }}{{ end }}</p>
-        {{ end }}
+        {{ with .period }}<p class="m-0 text-zinc-500 dark:text-zinc-400"><span class="font-medium">Project:</span> {{ . }}</p>{{ end }}
+        {{ with .involvement }}<p class="m-0 text-zinc-500 dark:text-zinc-400"><span class="font-medium">My involvement:</span> {{ . }}</p>{{ end }}
+        {{ with .funding }}<p class="m-0 text-zinc-500 dark:text-zinc-400">{{ . }}</p>{{ end }}
       </div>
       {{ end }}{{ end }}
 
@@ -176,7 +177,8 @@
         <div class="flex items-center gap-3 text-xs text-zinc-500 dark:text-zinc-500 flex-wrap mb-3">
           {{ if $item.Params.authors }}
           <div class="flex items-center gap-2 min-w-0">
-            {{ $slug := index $item.Params.authors 0 | urlize }}
+            {{ $first_author := index $item.Params.authors 0 }}
+            {{ $slug := $first_author | urlize }}
             {{ $profile := partial "functions/get_author_profile" $slug }}
             {{ $avatar := $profile.avatar }}
             <div class="relative h-6 w-6 flex-shrink-0">
@@ -189,15 +191,15 @@
                 </div>
               {{ end }}
             </div>
-            <span class="truncate max-w-[9rem] text-sm">{{ $profile.title }}</span>
+            <span class="truncate max-w-[9rem] text-sm">{{ if $profile.avatar }}{{ $profile.title }}{{ else }}{{ $first_author }}{{ end }}</span>
           </div>
           <span class="opacity-40">•</span>
           {{ end }}
           {{ if $showDate }}
             {{ if $isEvent }}
             <span class="hidden sm:inline whitespace-nowrap">{{ $event_dates }}</span>
-            {{ else if and (reflect.IsMap $item.Params.project_facts) $item.Params.project_facts.period }}
-            <span class="hidden sm:inline whitespace-nowrap">{{ $item.Params.project_facts.period }}</span>
+            {{ else if reflect.IsMap $item.Params.project_facts }}
+            {{/* period is already shown in the project facts line */}}
             {{ else }}
             <time class="hidden sm:inline whitespace-nowrap" datetime="{{ $item.Date.Format "2006-01-02" }}">
               {{ $item.Date | time.Format (site.Params.hugoblox.locale.date_format | default "Jan 2, 2006") }}

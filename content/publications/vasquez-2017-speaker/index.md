@@ -6,12 +6,12 @@ authors:
 - Tomás Arias-Vergara
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
-date: '2017-01-01'
+date: '2017-07-01'
 publishDate: '2026-08-10T10:22:36.629553Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'International Conference on Text, Speech, and Dialogue'
+  name: "International Conference on Text, Speech, and Dialogue (TSD)"
 
 tags:
 - Parkinson's Disease

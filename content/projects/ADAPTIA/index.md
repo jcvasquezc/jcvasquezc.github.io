@@ -21,7 +21,7 @@ project_facts:
   funding: "Basque Government · ELKARTEK"
 ---
 
-> **At a glance:** Researcher, in-car speech recognition for the automotive use case (Vicomtech, coordinator) · Apr 2023 – Dec 2024 · Basque Government · ELKARTEK
+> **At a glance:** Researcher, in-car speech recognition for the automotive use case (Vicomtech, coordinator) · Project: Apr 2023 – Dec 2024 · Basque Government · ELKARTEK
 
 The **ADAPT-IA** project addressed the research and development of Adaptive Artificial Intelligence paradigms, combining Active Learning, Transfer Learning, and Reinforcement Learning with Machine Learning Operations (MLOps) practices applied to Language Technologies (LT) for Basque across strategic industrial sectors. Its goal was to overcome the severe scarcity of annotated data in regional and technical domains, enabling continuous adaptation and deployment of neural speech and language models while keeping human expertise at the center of the learning loop.
 

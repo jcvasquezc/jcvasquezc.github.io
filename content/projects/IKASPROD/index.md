@@ -17,7 +17,7 @@ project_facts:
   funding: "Basque Government · ELKARTEK"
 ---
 
-> **At a glance:** Lead for robust multimodal speech recognition (WP1, Vicomtech) · May 2024 – Mar 2026 · Basque Government · ELKARTEK
+> **At a glance:** Lead for robust multimodal speech recognition (WP1, Vicomtech) · Project: May 2024 – Mar 2026 · Basque Government · ELKARTEK
 
 The **IKASprod** project (*Tecnologías avanzadas para el aprendizaje (IKASI) por demostración en entornos productivos inteligentes*) addresses the development of intuitive, natural interaction technologies to enable human operators to instruct and program collaborative industrial robots without writing manual code. By combining multimodal sensory streams, including speech, computer vision, and mixed reality, the project provides flexible, human-centered programming by demonstration to accelerate industrial reconfigurability in Industry 5.0.
 

@@ -14,11 +14,12 @@ tags:
   - Automatic Speech Recognition
 project_facts:
   period: "Sep 2021 – Feb 2024"
+  involvement: "Jul 2022 – Feb 2024 (after joining Vicomtech)"
   role: "Researcher, speech recognition for threat intelligence (Vicomtech)"
   funding: "EU Horizon 2020 · €8.0M EU funding"
 ---
 
-> **At a glance:** Researcher, speech recognition for threat intelligence (Vicomtech) · Sep 2021 – Feb 2024 · EU Horizon 2020 · €8.0M EU funding
+> **At a glance:** Researcher, speech recognition for threat intelligence (Vicomtech) · Project: Sep 2021 – Feb 2024 · My involvement: Jul 2022 – Feb 2024 (after joining Vicomtech) · EU Horizon 2020 · €8.0M EU funding
 
 Ensuring public spaces' safety while preserving the freedom of citizens represents a significant challenge for European societies. Soft targets like malls, stadiums, or big events continue to face a variety of evolving cyber and physical threats. APPRAISE builds on the latest advances in big data analysis, artificial intelligence, and advanced visualisation by creating a robust security framework that improves both the cyber and physical security of these public spaces.
 

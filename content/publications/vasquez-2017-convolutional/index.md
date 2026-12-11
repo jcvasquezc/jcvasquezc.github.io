@@ -10,7 +10,7 @@ publishDate: '2026-08-10T10:22:36.643005Z'
 publication_types:
 - paper-conference
 publication:
-  name: 'Proc. Interspeech 2017'
+  name: "Interspeech"
 
 tags:
 - Parkinson's Disease
