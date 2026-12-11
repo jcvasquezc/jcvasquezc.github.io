@@ -2,8 +2,8 @@
 title: Influence of the Interviewer on the Automatic Assessment of Alzheimer's Disease in the Context of the ADReSSo Challenge
 authors:
 - Paula Andrea Pérez-Toro
-- Sebastian P Bayerl
-- Tomas Arias-Vergara
+- Sebastian P. Bayerl
+- Tomás Arias-Vergara
 - me
 - Philipp Klumpp
 - Maria Schuster

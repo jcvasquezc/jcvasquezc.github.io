@@ -12,11 +12,11 @@ postnominals:
   - PhD
 status:
   icon: "☕️"
-role: AI Researcher
+role: Associate Researcher in Speech AI
 bio: |
-  I'm an Associate Researcher at <a href="https://www.vicomtech.org/en" target="_blank" rel="noopener noreferrer">Vicomtech</a> (since 2022). I do research on machine learning and speech processing, with a focus on multilingual ASR, emotion-aware avatar animation, voice anti-spoofing, and speech-based health assessment. 
-  I completed a joint PhD in machine learning and speech processing between <a href="https://www.udea.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Antioquia</a> and the <a href="https://lme.tf.fau.de/" target="_blank" rel="noopener noreferrer">Pattern Recognition Lab at FAU Erlangen-Nürnberg</a> (2018–2022). 
-  With over 9 years across academia and industry, I turn research into systems for accessibility, healthcare, and human–computer interaction.
+  I'm an Associate Researcher at <a href="https://www.vicomtech.org/en" target="_blank" rel="noopener noreferrer">Vicomtech</a> working on speech technology for real-world conditions: atypical and disordered voices, noisy industrial environments, under-resourced languages such as Basque, and adversarial attacks.
+  My work follows the voice from what is said (multilingual ASR) to how it is said (emotion and expressive avatars), who says it (anti-spoofing and speaker verification), and what it reveals about health (biomarkers for Parkinson's and Alzheimer's disease).
+  I did my PhD between <a href="https://www.udea.edu.co" target="_blank" rel="noopener noreferrer">Universidad de Antioquia</a> and the <a href="https://lme.tf.fau.de/" target="_blank" rel="noopener noreferrer">Pattern Recognition Lab at FAU Erlangen-Nürnberg</a>, and I have worked on these topics in both academia and industry.
 
 affiliations:
   - name: Vicomtech Foundation
@@ -36,10 +36,10 @@ links:
     url: https://orcid.org/0000-0003-4946-9232
 
 interests:
+  Applied AI in Healthcare: Biomedical signal processing and the application of machine learning to improve healthcare accessibility and outcomes.
   Speech Technologies & Multimodal AI: Multilingual ASR, generative speech/language models, and speech-driven avatar animation.
   Emotion Recognition & HCI: Modeling human-machine interactions to create highly personalized, responsive, and human-centered AI systems.
   Security & Biometrics: Voice antispoofing and robust biometric identification.
-  Applied AI in Healthcare: Biomedical signal processing and the application of machine learning to improve healthcare accessibility and outcomes.
 
 education:
   - degree: Doktor Ingenieur (Ph.D.)

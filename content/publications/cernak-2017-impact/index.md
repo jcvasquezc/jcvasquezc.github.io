@@ -11,7 +11,10 @@ authors:
 - Hamidreza Chinaei
 - Julius Hannink
 - Phani Sankar Nidadavolu
-- ' others'
+- me
+- Maria Yancheva
+- Alyssa Vann
+- Nikolai Vogler
 date: '2017-03-01'
 publishDate: '2026-08-10T10:22:36.670511Z'
 publication_types:

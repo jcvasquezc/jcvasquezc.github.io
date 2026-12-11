@@ -3,8 +3,8 @@ title: 'Anonymizing dysarthric speech: Investigating the effects of voice conver
   on pathological information preservation'
 authors:
 - Abner Hernandez
-- Paula Andrea Perez-Toro
-- Tomas Arias-Vergara
+- Paula Andrea Pérez-Toro
+- Tomás Arias-Vergara
 - me
 - Seung Hee Yang
 - Juan Rafael Orozco-Arroyave

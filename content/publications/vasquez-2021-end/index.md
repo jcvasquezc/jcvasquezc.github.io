@@ -3,7 +3,7 @@ title: 'End-2-end modeling of speech and gait from patients with Parkinson’s d
   comparison between high quality vs. smartphone data'
 authors:
 - me
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - Philipp Klumpp
 - Paula Andrea Pérez-Toro
 - Juan Rafael Orozco-Arroyave

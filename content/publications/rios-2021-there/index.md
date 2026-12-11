@@ -2,7 +2,7 @@
 title: Is there any additional information in a neural network trained for pathological
   speech classification?
 authors:
-- Cristian D Rı́os-Urrego
+- Cristian David Ríos-Urrego
 - me
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth

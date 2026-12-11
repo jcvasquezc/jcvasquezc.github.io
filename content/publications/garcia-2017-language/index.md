@@ -2,7 +2,7 @@
 title: Language independent assessment of motor impairments of patients with Parkinson’s
   disease using i-vectors
 authors:
-- Nicanor Garcia
+- Nicanor García-Ospina
 - me
 - Juan Rafael Orozco-Arroyave
 - Najim Dehak

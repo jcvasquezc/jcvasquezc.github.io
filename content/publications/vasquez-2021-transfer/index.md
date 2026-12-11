@@ -3,11 +3,11 @@ title: Transfer learning helps to improve the accuracy to classify patients with
   speech disorders in different languages
 authors:
 - me
-- Cristian David Rios-Urrego
-- Tomas Arias-Vergara
+- Cristian David Ríos-Urrego
+- Tomás Arias-Vergara
 - Maria Schuster
 - Jan Rusz
-- Elmar Noeth
+- Elmar Nöth
 - Juan Rafael Orozco-Arroyave
 date: '2021-10-01'
 publishDate: '2026-08-10T10:22:36.182515Z'

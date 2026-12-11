@@ -6,13 +6,15 @@ authors:
 - me
 - Tomás Arias-Vergara
 - Philipp Klumpp
-- M Sierra-Castrillón
-- ME Roldán-López
-- David Aguillón
-- Liliana Hincapié-Henao
+- M. Sierra-Castrillón
+- M. E. Roldán-López
+- D. Aguillón
+- L. Hincapié-Henao
 - Carlos Andrés Tobón-Quintero
 - Tobias Bocklet
-- ' others'
+- Maria Schuster
+- Juan Rafael Orozco-Arroyave
+- Elmar Nöth
 date: '2021-06-06'
 publishDate: '2026-08-10T10:22:36.448589Z'
 publication_types:

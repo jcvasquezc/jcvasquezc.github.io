@@ -6,12 +6,17 @@ authors:
 - Jesús Francisco Vargas-Bonilla
 - Raman Arora
 - Najim Dehak
-- Phani S Nidadavolu
+- Phani Sankar Nidadavolu
 - Heidi Christensen
 - Frank Rudzicz
 - Maria Yancheva
-- H Chinaei
-- ' others'
+- Hamidreza Chinaei
+- Alyssa Vann
+- Nikolai Vogler
+- Tobias Bocklet
+- Milos Cernak
+- Julius Hannink
+- Elmar Nöth
 date: '2018-07-01'
 publishDate: '2026-08-10T10:22:36.249790Z'
 publication_types:

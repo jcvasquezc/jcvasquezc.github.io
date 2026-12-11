@@ -1,6 +1,6 @@
 ---
 title: "APPRAISE - Facilitating Public & Private Security Operators to Mitigate Terrorism Scenarios Against Soft Targets"
-date: 2022-07-18T00:00:00Z
+date: 2021-09-01
 summary: "Adapting scalable speech recognition and online threat intelligence tools to secure European public spaces and soft targets."
 
 links:
@@ -12,7 +12,13 @@ links:
 tags:
   - Digital Security
   - Automatic Speech Recognition
+project_facts:
+  period: "Sep 2021 – Feb 2024"
+  role: "Researcher, speech recognition for threat intelligence (Vicomtech)"
+  funding: "EU Horizon 2020 · €8.0M EU funding"
 ---
+
+> **At a glance:** Researcher, speech recognition for threat intelligence (Vicomtech) · Sep 2021 – Feb 2024 · EU Horizon 2020 · €8.0M EU funding
 
 Ensuring public spaces' safety while preserving the freedom of citizens represents a significant challenge for European societies. Soft targets like malls, stadiums, or big events continue to face a variety of evolving cyber and physical threats. APPRAISE builds on the latest advances in big data analysis, artificial intelligence, and advanced visualisation by creating a robust security framework that improves both the cyber and physical security of these public spaces.
 

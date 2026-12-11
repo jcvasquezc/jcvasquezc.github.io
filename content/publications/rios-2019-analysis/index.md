@@ -2,7 +2,7 @@
 title: Analysis and evaluation of handwriting in patients with Parkinson’s disease
   using kinematic, geometrical, and non-linear features
 authors:
-- Cristian D Rios-Urrego
+- Cristian David Ríos-Urrego
 - me
 - Jesús Francisco Vargas-Bonilla
 - Elmar Nöth

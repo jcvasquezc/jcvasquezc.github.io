@@ -1,6 +1,5 @@
 ---
-title: Assessing the dysarthria level of Parkinson’s disease patients with gMM-UBM
-  supervectors using phonological posteriors and diadochokinetic exercises
+title: "Assessing the dysarthria level of Parkinson’s disease patients with GMM-UBM supervectors using phonological posteriors and diadochokinetic exercises"
 authors:
 - Gabriel F Miller
 - me

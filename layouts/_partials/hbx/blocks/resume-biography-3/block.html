@@ -1,5 +1,5 @@
 {{/* Hugo Blox: Biography 3 */}}
-{{/* LOCAL OVERRIDE of HugoBlox kit 61f41d3667f1: adds optional `content.name_prefix`
+{{/* LOCAL OVERRIDE of HugoBlox kit 61f41d3667f1: adds optional `content.name_prefix` and `content.tagline`
      (e.g. "Dr.") to the name heading only, so publications keep the plain author name.
      Re-copy from the kit and re-apply this change when upgrading HugoBlox. */}}
 {{/* Documentation: https://hugoblox.com/blocks/ */}}
@@ -236,6 +236,9 @@
           {{ end }}
           {{ with $role_text }}
             <p class="text-2xl font-semibold text-primary-600 dark:text-primary-400">{{ . | markdownify | emojify }}</p>
+          {{ end }}
+          {{ with index $content "tagline" }}
+            <p class="mt-1 text-lg italic text-gray-700 dark:text-gray-300">{{ . }}</p>
           {{ end }}
           
           {{ $affiliations_raw := $profile.affiliations }}

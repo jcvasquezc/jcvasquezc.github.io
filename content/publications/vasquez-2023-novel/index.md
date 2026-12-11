@@ -3,7 +3,7 @@ title: 'Novel speech recognition systems applied to forensics within child explo
   Wav2vec2. 0 vs. whisper'
 authors:
 - me
-- Aitor Álvarez Muniain
+- Aitor Álvarez
 date: '2023-01-01'
 publishDate: '2026-08-10T10:22:36.135501Z'
 publication_types:

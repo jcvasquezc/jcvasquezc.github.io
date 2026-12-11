@@ -1,12 +1,12 @@
 ---
-title: The phonetic footprint of covid-19?
+title: "The phonetic footprint of COVID-19?"
 authors:
 - Philipp Klumpp
 - Tobias Bocklet
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - me
 - Paula Andrea Pérez-Toro
-- Sebastian P Bayerl
+- Sebastian P. Bayerl
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
 date: '2021-08-30'

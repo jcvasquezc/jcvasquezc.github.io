@@ -2,7 +2,7 @@
 title: "Cognitive determinants of dysarthria in Parkinson's disease: an automated
   machine learning approach"
 authors:
-- Adolfo M Garcı́a
+- Adolfo M. García
 - Tomás Arias-Vergara
 - me
 - Elmar Nöth
@@ -10,7 +10,7 @@ authors:
 - Ariane E Welch
 - Yamile Bocanegra
 - Ana Baena
-- Juan R Orozco-Arroyave
+- Juan Rafael Orozco-Arroyave
 date: '2021-08-14'
 publishDate: '2026-08-10T10:22:36.168705Z'
 publication_types:

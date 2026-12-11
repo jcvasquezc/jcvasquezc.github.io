@@ -1,7 +1,7 @@
 ---
 title: Parkinson's Disease Progression Assessment from Speech Using GMM-UBM
 authors:
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - me
 - Juan Rafael Orozco-Arroyave
 - Jesús Francisco Vargas-Bonilla

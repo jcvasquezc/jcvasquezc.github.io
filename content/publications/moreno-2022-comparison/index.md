@@ -2,9 +2,9 @@
 title: Comparison of Named Entity Recognition Methods on Real-World and Highly Imbalanced
   Business Document Datasets
 authors:
-- S.A. Moreno-Acevedo
+- Santiago A. Moreno-Acevedo
 - me
-- J.R Orozco-Arroyave
+- Juan Rafael Orozco-Arroyave
 date: '2022-01-01'
 publishDate: '2026-08-10T10:22:36.400846Z'
 publication_types:

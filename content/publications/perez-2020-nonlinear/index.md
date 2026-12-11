@@ -2,11 +2,11 @@
 title: Nonlinear dynamics and Poincaré sections to model gait impairments in different
   stages of Parkinson’s disease
 authors:
-- PA Pérez-Toro
+- Paula Andrea Pérez-Toro
 - me
-- T Arias-Vergara
-- E Nöth
-- JR Orozco-Arroyave
+- Tomás Arias-Vergara
+- Elmar Nöth
+- Juan Rafael Orozco-Arroyave
 date: '2020-05-27'
 publishDate: '2026-08-10T10:22:36.196639Z'
 publication_types:

@@ -7,7 +7,7 @@ authors:
 - Peter Leškovskỳ
 - Stavroula Bourou
 - me
-- Aitor Garcı́a-Pablos
+- Aitor García-Pablos
 - Santiago Cerezo Sánchez
 - Anastasios Dimou
 - Charalampos Z Patrikakis

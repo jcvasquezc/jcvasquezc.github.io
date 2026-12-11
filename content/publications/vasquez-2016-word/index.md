@@ -1,10 +1,9 @@
 ---
-title: Word accuracy and dynamic time warping to assess intelligibility deficits in
-  patients with parkinsons disease
+title: "Word accuracy and dynamic time warping to assess intelligibility deficits in patients with Parkinsons disease"
 authors:
 - me
-- JR Orozco-Arroyave
-- E Nöth
+- Juan Rafael Orozco-Arroyave
+- Elmar Nöth
 date: '2016-08-01'
 publishDate: '2026-08-10T10:22:36.690620Z'
 publication_types:

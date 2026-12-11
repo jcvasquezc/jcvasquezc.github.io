@@ -3,10 +3,10 @@ title: Wavelet-based time-frequency representations for automatic recognition of
   from speech
 authors:
 - me
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - Juan Rafael Orozco-Arroyave
 - Jesús Francisco Vargas-Bonilla
-- Elmar Noeth
+- Elmar Nöth
 date: '2016-01-01'
 publishDate: '2026-08-10T10:22:36.697370Z'
 publication_types:

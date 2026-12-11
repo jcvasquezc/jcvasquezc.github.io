@@ -4,8 +4,8 @@ title: A non-linear dynamics approach to classify gait signals of patients with 
 authors:
 - Paula Andrea Pérez-Toro
 - me
-- Tomas Arias-Vergara
-- Nicanor Garcia-Ospina
+- Tomás Arias-Vergara
+- Nicanor García-Ospina
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
 date: '2018-01-01'

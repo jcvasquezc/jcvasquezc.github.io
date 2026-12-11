@@ -2,7 +2,7 @@
 title: 'Multi-channel spectrograms for speech processing applications using deep learning
   methods'
 authors:
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - Philipp Klumpp
 - me
 - Elmar Nöth

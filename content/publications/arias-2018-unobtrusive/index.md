@@ -1,12 +1,11 @@
 ---
-title: UNOBTRUSIVE MONITORING OF SPEECH IMPAIRMENTS OF PARKINSON’S DISEASE PATIENTS
-  THROUGH MOBILE DEVICES
+title: "Unobtrusive Monitoring of Speech Impairments of Parkinson’s Disease Patients Through Mobile Devices"
 authors:
-- T Arias-Vergara
+- Tomás Arias-Vergara
 - me
-- JR Orozco-Arroyave
-- P Klumpp
-- E Nöth
+- Juan Rafael Orozco-Arroyave
+- Philipp Klumpp
+- Elmar Nöth
 date: '2018-04-01'
 publishDate: '2026-08-10T10:22:36.576297Z'
 publication_types:

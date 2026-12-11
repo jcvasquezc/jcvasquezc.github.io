@@ -4,7 +4,10 @@ authors:
 - Philipp Klumpp
 - Tomás Arias-Vergara
 - me
-- Paula Andrea
+- Paula Andrea Pérez-Toro
+- Florian Hönig
+- Elmar Nöth
+- Juan Rafael Orozco-Arroyave
 date: '2020-10-25'
 publishDate: '2026-08-10T10:22:36.476049Z'
 publication_types:

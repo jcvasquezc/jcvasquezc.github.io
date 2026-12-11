@@ -3,7 +3,7 @@ title: Feature Representation of Pathophysiology of Parkinsonian Dysarthria
 authors:
 - Alice Rueda
 - me
-- Cristian David Rios-Urrego
+- Cristian David Ríos-Urrego
 - Juan Rafael Orozco-Arroyave
 - Sridhar Krishnan
 - Elmar Nöth

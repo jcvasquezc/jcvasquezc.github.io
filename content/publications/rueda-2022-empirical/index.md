@@ -5,7 +5,7 @@ authors:
 - Alice Rueda
 - me
 - Juan Rafael Orozco-Arroyave
-- Elmar Noeth
+- Elmar Nöth
 - Sridhar Krishnan
 date: '2022-03-01'
 publishDate: '2026-08-10T10:22:36.148940Z'

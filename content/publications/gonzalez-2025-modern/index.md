@@ -6,7 +6,7 @@ authors:
 - me
 - Haritz Arzelus
 - Aitor Álvarez
-- Santiago A Moreno-Acevedo
+- Santiago A. Moreno-Acevedo
 date: '2025-01-01'
 publishDate: '2026-08-10T10:22:36.105898Z'
 publication_types:

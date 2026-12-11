@@ -2,11 +2,11 @@
 title: Automatic Emotion Recognition in Compressed Speech Using Acoustic and Non-Linear
   Features
 authors:
-- N Garcıa
+- N Garcia
 - me
-- JD Arias-Londono
-- JF Várgas-Bonilla
-- JR Orozco-Arroyave
+- Julián David Arias-Londoño
+- Jesús Francisco Vargas-Bonilla
+- Juan Rafael Orozco-Arroyave
 date: '2015-09-01'
 publishDate: '2026-08-10T10:22:36.747918Z'
 publication_types:

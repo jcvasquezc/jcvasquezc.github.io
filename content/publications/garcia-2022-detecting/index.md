@@ -1,13 +1,13 @@
 ---
 title: "Detecting Parkinson’s disease and its cognitive phenotypes via automated semantic analyses of action stories"
 authors:
-- Adolfo M García
+- Adolfo M. García
 - Daniel Escobar-Grisales
 - me
 - Yamile Bocanegra
 - Leonardo Moreno
 - Jairo Carmona
-- Juan R Orozco-Arroyave
+- Juan Rafael Orozco-Arroyave
 date: '2022-11-25'
 publishDate: '2026-08-10T10:22:36.168705Z'
 publication_types:

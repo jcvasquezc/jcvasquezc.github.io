@@ -3,10 +3,10 @@ title: Articulation and empirical mode decomposition features in diadochokinetic
   for the speech assessment of Parkinson’s disease patients
 authors:
 - me
-- Cristian D Rios-Urrego
+- Cristian David Ríos-Urrego
 - Alice Rueda
 - Juan Rafael Orozco-Arroyave
-- Sri Krishnan
+- Sridhar Krishnan
 - Elmar Nöth
 date: '2019-01-01'
 publishDate: '2026-08-10T10:22:36.563013Z'

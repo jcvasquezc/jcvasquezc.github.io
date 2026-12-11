@@ -2,7 +2,7 @@
 title: Speaker models for monitoring Parkinson’s disease progression considering different
   communication channels and acoustic conditions
 authors:
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - me
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth

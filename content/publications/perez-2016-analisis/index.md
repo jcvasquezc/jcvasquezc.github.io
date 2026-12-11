@@ -2,9 +2,9 @@
 title: Análisis motriz en las extremidades inferiores para el monitoreo del estado
   neurológico de pacientes con enfermedad de Parkinson
 authors:
-- Paula Andrea Pérez Toro
+- Paula Andrea Pérez-Toro
 - me
-- Juan Rafael Orozco Arroyave
+- Juan Rafael Orozco-Arroyave
 - Julius Hannick
 - Elmar Nöth
 date: '2016-01-01'

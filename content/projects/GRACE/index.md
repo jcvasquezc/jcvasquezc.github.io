@@ -1,6 +1,6 @@
 ---
 title: "GRACE - Global Response Against Child Exploitation"
-date: 2022-07-18T06:06:17-05:00
+date: 2020-06-01
 summary: "Equipping European law enforcement with multilingual speech recognition and keyword spotting to counter online exploitation."
 
 # Top action buttons
@@ -15,7 +15,13 @@ tags:
 publications:
   - vasquez-2023-novel
   - psaltis-2023-fostering
+project_facts:
+  period: "Jun 2020 – Nov 2023"
+  role: "Lead for multilingual speech recognition and keyword spotting (Vicomtech)"
+  funding: "EU Horizon 2020 · €6.8M EU funding"
 ---
+
+> **At a glance:** Lead for multilingual speech recognition and keyword spotting (Vicomtech) · Jun 2020 – Nov 2023 · EU Horizon 2020 · €6.8M EU funding
 
 GRACE aimed to equip European law enforcement agencies (LEAs) with advanced analytical and investigative capabilities to respond to the spread of online child sexual exploitation material (CSEM). 
 

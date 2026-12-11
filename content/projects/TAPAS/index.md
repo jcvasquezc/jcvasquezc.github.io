@@ -1,6 +1,6 @@
 ---
 title: "TAPAS - Training Network on Automatic Processing of PAthological Speech"
-date: 2018-04-01T06:06:17-05:00
+date: 2017-11-01
 summary: "Transforming the well-being of individuals with speech pathologies through early detection, automated therapy, and inclusive assisted living technologies."
 
 links:
@@ -10,7 +10,13 @@ links:
 tags:
   - Pathological Speech Processing
   - Digital Biomarkers
+project_facts:
+  period: "Nov 2017 – Sep 2022"
+  role: "Marie Skłodowska-Curie Early-Stage Researcher (FAU Erlangen-Nürnberg, 2018–2021)"
+  funding: "EU Horizon 2020 MSCA-ITN · €3.9M"
 ---
+
+> **At a glance:** Marie Skłodowska-Curie Early-Stage Researcher (FAU Erlangen-Nürnberg, 2018–2021) · Nov 2017 – Sep 2022 · EU Horizon 2020 MSCA-ITN · €3.9M
 
 There is an increasing number of people across Europe with debilitating speech pathologies (e.g., due to stroke, Parkinson's disease, or ALS). These groups face communication problems that can lead to social exclusion, and they are now being further marginalized by a new wave of consumer speech technology that is rarely robust to atypical speech. 
 

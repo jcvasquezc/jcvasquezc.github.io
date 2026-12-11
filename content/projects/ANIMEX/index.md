@@ -1,6 +1,6 @@
 ---
 title: "ANIMEX: Expressive Avatar Animation from Speech and Motion Capture"
-date: 2023-09-01T00:00:00Z
+date: 2023-09-01
 summary: "Development of AI technologies for the automated animation of expressive and emotional 3D avatars from speech and MoCap suits, applied to real-time live events and audiovisual production."
 
 tags:
@@ -9,7 +9,13 @@ tags:
 
 publications:
   - vasquez-2025-emotion
+project_facts:
+  period: "Since Sep 2023"
+  role: "Principal Investigator for Vicomtech and technical co-director"
+  funding: "Basque Government · HAZITEK"
 ---
+
+> **At a glance:** Principal Investigator for Vicomtech and technical co-director · Since Sep 2023 · Basque Government · HAZITEK
 
 The **ANIMEX** project focused on the research and development of artificial intelligence technologies to automate the creation of highly expressive and natural 3D virtual characters. Its core objective was to enable avatars to reflect emotional states and modulate facial expressions and lip synchronization directly from an actor's speech signal, eliminating intrusive head-mounted camera (HMC) systems while integrating full-body pose and motion via motion capture (MoCap) suits.
 

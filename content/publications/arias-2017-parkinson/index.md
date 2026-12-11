@@ -2,7 +2,7 @@
 title: 'Parkinson’s disease and aging: analysis of their effect in phonation and articulation
   of speech'
 authors:
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - me
 - Juan Rafael Orozco-Arroyave
 date: '2017-08-04'

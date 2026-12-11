@@ -1,7 +1,7 @@
 ---
 title: Phonological I-vectors to detect Parkinson’s disease
 authors:
-- Nicanor Garcia-Ospina
+- Nicanor García-Ospina
 - Tomás Arias-Vergara
 - me
 - Juan Rafael Orozco-Arroyave

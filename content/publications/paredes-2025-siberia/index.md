@@ -2,15 +2,15 @@
 title: 'Siberia: A self-sovereign identity and multi-factor authentication framework
   for industrial access'
 authors:
-- Daniel Paredes-Garcı́a
+- Daniel Paredes-García
 - José Álvaro Fernández-Carrasco
-- Jon Ander Medina López
+- Jone López
 - me
 - Imanol Jericó Yoldi
-- Santiago Andrés Moreno-Acevedo
+- Santiago A. Moreno-Acevedo
 - Ander González-Docasal
-- Haritz Arzelus Irazusta
-- Aitor Álvarez Muniain
+- Haritz Arzelus
+- Aitor Álvarez
 - Yeray de Diego Loinaz
 date: '2025-01-01'
 publishDate: '2026-08-10T10:22:36.115025Z'
@@ -52,7 +52,7 @@ image:
   focal_point: ""
   preview_only: false
 
-project:
+projects:
 - SIBERIA
 
 

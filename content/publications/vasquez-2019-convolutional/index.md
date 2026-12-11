@@ -3,8 +3,8 @@ title: Convolutional neural networks and a transfer learning strategy to classif
   Parkinson’s disease from speech in three different languages
 authors:
 - me
-- Tomas Arias-Vergara
-- Cristian D Rios-Urrego
+- Tomás Arias-Vergara
+- Cristian David Ríos-Urrego
 - Maria Schuster
 - Jan Rusz
 - Juan Rafael Orozco-Arroyave
@@ -25,7 +25,7 @@ awards:
   - name: "Best paper award - CIARP 2018"
     level: winner
     date: "2018"
-    note: "Iberoamerican conference on Pattern Recongition."
+    note: "Awarded at CIARP 2018 (Iberoamerican Congress on Pattern Recognition); the Springer proceedings were published in 2019, hence the 2019 date of the paper."
 
 projects:
  - TAPAS

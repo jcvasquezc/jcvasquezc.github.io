@@ -1,6 +1,6 @@
 ---
 title: "ADAPT-IA: Towards Adaptive AI in Language Technologies Applied to RIS3 Industrial Sectors"
-date: 2023-04-01T00:00:00Z
+date: 2023-04-01
 summary: "Research and development of Adaptive AI and MLOps methodologies for Language Technologies in Basque, building robust ASR systems for in-cabin vehicle interaction inside driving simulators."
 
 links:
@@ -15,7 +15,13 @@ tags:
 publications:
   - alvarez-2025-adapt
   - akcharov-2025-multilingual
+project_facts:
+  period: "Apr 2023 – Dec 2024"
+  role: "Researcher, in-car speech recognition for the automotive use case (Vicomtech, coordinator)"
+  funding: "Basque Government · ELKARTEK"
 ---
+
+> **At a glance:** Researcher, in-car speech recognition for the automotive use case (Vicomtech, coordinator) · Apr 2023 – Dec 2024 · Basque Government · ELKARTEK
 
 The **ADAPT-IA** project addressed the research and development of Adaptive Artificial Intelligence paradigms, combining Active Learning, Transfer Learning, and Reinforcement Learning with Machine Learning Operations (MLOps) practices applied to Language Technologies (LT) for Basque across strategic industrial sectors. Its goal was to overcome the severe scarcity of annotated data in regional and technical domains, enabling continuous adaptation and deployment of neural speech and language models while keeping human expertise at the center of the learning loop.
 

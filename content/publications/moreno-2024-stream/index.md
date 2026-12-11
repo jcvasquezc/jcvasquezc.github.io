@@ -2,9 +2,9 @@
 title: Stream-based active learning for speech emotion recognition via hybrid data
   selection and continuous learning
 authors:
-- Santiago A Moreno-Acevedo
+- Santiago A. Moreno-Acevedo
 - me
-- Juan M Martı́n-Doñas
+- Juan Manuel Martín-Doñas
 - Aitor Álvarez
 date: '2024-01-01'
 publishDate: '2026-08-10T10:22:36.345931Z'

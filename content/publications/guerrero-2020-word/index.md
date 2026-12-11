@@ -1,10 +1,9 @@
 ---
-title: Word-embeddings and grammar features to detect language disorders in alzheimer’s
-  disease patients
+title: "Word-embeddings and grammar features to detect language disorders in Alzheimer’s disease patients"
 authors:
 - Juan S Guerrero-Cristancho
 - me
-- Juan R Orozco-Arroyave
+- Juan Rafael Orozco-Arroyave
 date: '2020-01-30'
 publishDate: '2026-08-10T10:22:36.223474Z'
 publication_types:

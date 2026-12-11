@@ -2,7 +2,7 @@
 title: Multi-channel convolutional neural networks for automatic detection of speech
   deficits in cochlear implant users
 authors:
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - me
 - Sandra Gollwitzer
 - Juan Rafael Orozco-Arroyave

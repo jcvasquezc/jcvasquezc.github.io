@@ -4,8 +4,8 @@ title: Non-linear dynamics characterization from wavelet packet transform for au
 authors:
 - me
 - Juan Rafael Orozco-Arroyave
-- Julián D Arias-Londoño
-- Jesus Francisco Vargas-Bonilla
+- Julián David Arias-Londoño
+- Jesús Francisco Vargas-Bonilla
 - Elmar Nöth
 date: '2016-01-01'
 publishDate: '2026-08-10T10:22:36.725910Z'

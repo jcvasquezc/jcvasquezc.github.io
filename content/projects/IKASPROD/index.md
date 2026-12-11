@@ -1,6 +1,6 @@
 ---
 title: "IKASprod: Advanced Technologies for Learning by Demonstration in Intelligent Production Environments"
-date: 2024-04-01T00:00:00Z
+date: 2024-05-01
 summary: "Research on multimodal human-robot collaboration (HRC) in noisy manufacturing plants, combining acoustic ASR, visual speech recognition (lip-reading), and edge-deployable LLM arbitration to control robotic arms."
 
 tags:
@@ -11,7 +11,13 @@ tags:
 
 publications:
   - vasquez-2026-multimodal
+project_facts:
+  period: "May 2024 – Mar 2026"
+  role: "Lead for robust multimodal speech recognition (WP1, Vicomtech)"
+  funding: "Basque Government · ELKARTEK"
 ---
+
+> **At a glance:** Lead for robust multimodal speech recognition (WP1, Vicomtech) · May 2024 – Mar 2026 · Basque Government · ELKARTEK
 
 The **IKASprod** project (*Tecnologías avanzadas para el aprendizaje (IKASI) por demostración en entornos productivos inteligentes*) addresses the development of intuitive, natural interaction technologies to enable human operators to instruct and program collaborative industrial robots without writing manual code. By combining multimodal sensory streams, including speech, computer vision, and mixed reality, the project provides flexible, human-centered programming by demonstration to accelerate industrial reconfigurability in Industry 5.0.
 

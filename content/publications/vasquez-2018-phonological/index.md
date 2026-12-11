@@ -1,9 +1,8 @@
 ---
-title: Phonological posteriors and gru recurrent units to assess speech impairments
-  of patients with Parkinson’s disease
+title: "Phonological posteriors and GRU recurrent units to assess speech impairments of patients with Parkinson’s disease"
 authors:
 - me
-- Nicanor Garcia-Ospina
+- Nicanor García-Ospina
 - Juan Rafael Orozco-Arroyave
 - Milos Cernak
 - Elmar Nöth

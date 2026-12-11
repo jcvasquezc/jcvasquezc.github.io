@@ -2,8 +2,8 @@
 title: Language generalization using active learning in the context of Parkinson’s
   disease classification
 authors:
-- Santiago Andres Moreno-Acevedo
-- Cristian D Rı́os-Urrego
+- Santiago A. Moreno-Acevedo
+- Cristian David Ríos-Urrego
 - me
 - Jan Rusz
 - Elmar Nöth

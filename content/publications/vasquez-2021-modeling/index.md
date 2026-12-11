@@ -3,10 +3,10 @@ title: On Modeling Glottal Source Information for Phonation Assessment in Parkin
   Disease
 authors:
 - me
-- J Fritsch
-- JR Orozco-Arroyave
-- E Nöth
-- M Magimai-Doss
+- Julian Fritsch
+- Juan Rafael Orozco-Arroyave
+- Elmar Nöth
+- Mathew Magimai-Doss
 date: '2021-08-30'
 publishDate: '2026-08-10T10:22:36.462428Z'
 publication_types:

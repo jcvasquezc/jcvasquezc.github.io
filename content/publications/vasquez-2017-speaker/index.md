@@ -1,6 +1,5 @@
 ---
-title: Speaker model to monitor the neurological state and the dysarthria level of
-  patients with parkinson’s disease
+title: "Speaker model to monitor the neurological state and the dysarthria level of patients with Parkinson’s disease"
 authors:
 - me
 - Reynel Castrillón

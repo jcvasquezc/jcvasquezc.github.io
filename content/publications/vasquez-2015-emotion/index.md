@@ -3,7 +3,7 @@ title: Emotion recognition from speech under environmental noise conditions usin
   wavelet decomposition
 authors:
 - me
-- Nicanor Garcı́a
+- Nicanor García-Ospina
 - Juan Rafael Orozco-Arroyave
 - Julián David Arias-Londoño
 - Jesús Francisco Vargas-Bonilla

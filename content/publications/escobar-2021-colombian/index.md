@@ -3,7 +3,7 @@ title: Colombian dialect recognition based on information extracted from speech 
   text signals
 authors:
 - Daniel Escobar-Grisales
-- Cristian D Rios-Urrego
+- Cristian David Ríos-Urrego
 - Diego Alexander López-Santander
 - Jeferson David Gallo-Aristizabal
 - me

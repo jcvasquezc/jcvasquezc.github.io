@@ -19,9 +19,9 @@ hugoblox:
     # Schema.org type for structured data
     type: person # person | organization | local_business
     # Short tagline displayed on your site
-    tagline: "Associate Researcher in Speech Technologies at Vicomtech"
+    tagline: "Speech AI that works for every voice, and can be trusted."
     # Site meta description for search engines and social sharing
-    description: "Dr. Juan Camilo Vasquez-Correa is an AI researcher at Vicomtech working on speech recognition, emotion-aware avatar animation, voice anti-spoofing and speech-based health assessment."
+    description: "Dr. Juan Camilo Vasquez-Correa, Associate Researcher in Speech AI at Vicomtech: speech technology for real-world and atypical voices, from speech recognition and emotion to anti-spoofing and speech-based health assessment."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       linkedin: "https://www.linkedin.com/in/jcvasquezc/" # Twitter/X handle for Twitter Cards (without @)
@@ -128,7 +128,7 @@ hugoblox:
   seo:
     # Browser tab title override (defaults to identity.name if not set)
     # Optimized to include your title and role for better search engine indexing
-    title: "Dr. Juan Camilo Vasquez-Correa | Associate Research Scientist"
+    title: "Dr. Juan Camilo Vasquez-Correa | Speech AI that works for every voice"
     
     # For local_business identity type only
     # (Since this is a personal academic CV, this is less critical unless you use a specific schema, but keeping your professional location is good practice)

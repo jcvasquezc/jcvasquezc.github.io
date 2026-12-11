@@ -1,6 +1,5 @@
 ---
-title: Phonation and articulation analyses in laryngeal pathologies, cleft lip and
-  palate, and parkinson’s disease
+title: "Phonation and articulation analyses in laryngeal pathologies, cleft lip and palate, and Parkinson’s disease"
 authors:
 - JC Jiménez-Monsalve
 - me

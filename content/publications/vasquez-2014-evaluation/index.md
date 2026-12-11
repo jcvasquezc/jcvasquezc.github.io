@@ -3,7 +3,7 @@ title: Evaluation of wavelet measures on automatic detection of emotion in noisy
   telephony speech signals
 authors:
 - me
-- Nicanor Garcı́a
+- Nicanor García-Ospina
 - Jesús Francisco Vargas-Bonilla
 - Juan Rafael Orozco-Arroyave
 - Julián David Arias-Londoño

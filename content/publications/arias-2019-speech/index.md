@@ -2,13 +2,13 @@
 title: Speech differences between CI users with pre-and postlingual onset of deafness
   detected by speech processing methods on voiceless to voice transitions
 authors:
-- T Arias-Vergara
-- S Gollwitzer
-- JR Orozco-Arroyave
+- Tomás Arias-Vergara
+- Sandra Gollwitzer
+- Juan Rafael Orozco-Arroyave
 - me
-- E Nöth
+- Elmar Nöth
 - C Högerle
-- M Schuster
+- Maria Schuster
 date: '2019-04-01'
 publishDate: '2026-08-10T10:22:36.508910Z'
 publication_types:

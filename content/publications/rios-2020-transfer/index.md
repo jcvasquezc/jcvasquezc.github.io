@@ -1,8 +1,7 @@
 ---
-title: Transfer learning to detect parkinson’s disease from speech in different languages
-  using convolutional neural networks with layer freezing
+title: "Transfer learning to detect Parkinson’s disease from speech in different languages using convolutional neural networks with layer freezing"
 authors:
-- Cristian David Rios-Urrego
+- Cristian David Ríos-Urrego
 - me
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth

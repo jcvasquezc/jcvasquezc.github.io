@@ -10,8 +10,7 @@ publishDate: '2026-08-10T10:22:36.210213Z'
 publication_types:
 - chapter
 publication:
-  name: 'Neurological Disorders and Imaging Physics,'
-
+  name: 'Neurological Disorders and Imaging Physics'
 tags:
 - Parkinson's Disease
 - Gait Processing

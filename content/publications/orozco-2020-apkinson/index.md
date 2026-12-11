@@ -8,11 +8,19 @@ authors:
 - Paula Andrea Pérez-Toro
 - Daniel Escobar-Grisales
 - Nils Roth
-- Cristian David Rı́os-Urrego
+- Cristian David Ríos-Urrego
 - Martin Strauss
 - Helber Andrés Carvajal-Castaño
-- Sebastian Bayerl
-- ' others'
+- Sebastian P. Bayerl
+- Luis Reinel Castrillón-Osorio
+- Tomás Arias-Vergara
+- Arne Küderle
+- Felipe Orlando López-Pabón
+- Luis Felipe Parra-Gallego
+- Björn Eskofier
+- Luis Felipe Gómez-Gómez
+- Maria Schuster
+- Elmar Nöth
 date: '2020-06-01'
 publishDate: '2026-08-10T10:22:36.203203Z'
 publication_types:

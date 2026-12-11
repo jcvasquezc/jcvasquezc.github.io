@@ -2,7 +2,7 @@
 title: "Multimodal assessment of Parkinson's disease: a deep learning approach"
 authors:
 - me
-- Tomas Arias-Vergara
+- Tomás Arias-Vergara
 - Juan Rafael Orozco-Arroyave
 - Björn Eskofier
 - Jochen Klucken

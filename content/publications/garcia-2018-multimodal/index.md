@@ -1,7 +1,7 @@
 ---
 title: Multimodal i-vectors to detect and evaluate Parkinson's disease
 authors:
-- Nicanor Garcı́a
+- Nicanor García-Ospina
 - me
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth

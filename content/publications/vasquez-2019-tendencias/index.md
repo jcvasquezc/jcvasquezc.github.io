@@ -1,6 +1,5 @@
 ---
-title: 'TENDENCIAS Y MÉTODOS DE TECNOLOGÍAS DE LA INFORMACIÓN PARA APLICACIONES FARMACÉUTICAS:
-  UNA VISIÓN GENERAL'
+title: "Tendencias y métodos de tecnologías de la información para aplicaciones farmacéuticas: una visión general"
 authors:
 - me
 date: '2019-01-01'
@@ -9,4 +8,7 @@ publication_types:
 - article-journal
 publication:
   name: 'REVISTA DE LA FACULTAD DE CIENCIAS FARMACÉUTICAS Y ALIMENTARIAS'
+links:
+- type: source
+  url: "https://doi.org/10.17533/udea.vitae.340425"
 ---

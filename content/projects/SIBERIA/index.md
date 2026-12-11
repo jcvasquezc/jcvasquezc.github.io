@@ -1,6 +1,6 @@
 ---
 title: "SIBERIA - Self-Sovereign Identity with Biometric Encrypted and Robust Integrated Authentication"
-date: 2024-06-19T00:00:00Z
+date: 2024-06-01
 summary: "Decentralized digital identity management framework combining Self-Sovereign Identity (SSI) with spoofing-aware speaker verification (SASV) and continuous behavioral authentication."
 
 tags:
@@ -13,7 +13,13 @@ tags:
 
 publications:
   - paredes-2025-siberia
+project_facts:
+  period: "Since Jun 2024"
+  role: "Core team, spoofing-aware speaker verification (SASV) module"
+  funding: "Vicomtech internal multi-area project"
 ---
+
+> **At a glance:** Core team, spoofing-aware speaker verification (SASV) module · Since Jun 2024 · Vicomtech internal multi-area project
 
 The **SIBERIA** project developed an integrated, user-controlled digital identity management platform that combines Self-Sovereign Identity (SSI), multi-factor verification, and privacy-preserving biometrics. Designed to eliminate the vulnerabilities inherent in centralized credential repositories, the architecture grants users direct ownership over their digital identity, ensuring that biometric verification can occur securely without exposing raw biometric data to third-party services.
 

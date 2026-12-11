@@ -1,13 +1,13 @@
 ---
-title: The vicomtech speech transcription systems for the Albayzı́n 2024 Bilingual
+title: The vicomtech speech transcription systems for the Albayzín 2024 Bilingual
   Basque-Spanish speech to text (BBS-S2T) challenge
 authors:
 - me
 - Aitor Álvarez
 - Haritz Arzelus
-- Santiago Andrés Moreno Acevedo
+- Santiago A. Moreno-Acevedo
 - Ander González-Docasal
-- Juan Manuel Martı́n-Doñas
+- Juan Manuel Martín-Doñas
 date: '2024-11-11'
 publishDate: '2026-08-10T10:22:36.373882Z'
 publication_types:

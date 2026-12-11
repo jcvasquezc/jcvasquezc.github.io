@@ -2,11 +2,11 @@
 title: Evaluation of the effects of speech enhancement algorithms on the detection
   of fundamental frequency of speech
 authors:
-- N Garcı́a
+- Nicanor García-Ospina
 - me
-- JF Várgas-Bonilla
-- JD Arias-Londono
-- JR Orozco-Arroyave
+- Jesús Francisco Vargas-Bonilla
+- Julián David Arias-Londoño
+- Juan Rafael Orozco-Arroyave
 date: '2014-09-01'
 publishDate: '2026-08-10T10:22:36.768853Z'
 publication_types:

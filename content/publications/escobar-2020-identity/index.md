@@ -4,9 +4,8 @@ title: Identity verification in virtual education using biometric analysis based
 authors:
 - Daniel Escobar-Grisales
 - me
-- Jesús F Vargas-Bonilla
+- Jesús Francisco Vargas-Bonilla
 - Juan Rafael Orozco-Arroyave
-- ' others'
 date: '2020-01-30'
 publishDate: '2026-08-10T10:22:36.229977Z'
 publication_types:

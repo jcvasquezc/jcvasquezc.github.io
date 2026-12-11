@@ -2,10 +2,10 @@
 title: Automatic intelligibility assessment of Parkinson’s disease with diadochokinetic
   exercises
 authors:
-- L Felipe Parra-Gallego
+- Luis Felipe Parra-Gallego
 - Tomás Arias-Vergara
 - me
-- Nicanor Garcia-Ospina
+- Nicanor García-Ospina
 - Juan Rafael Orozco-Arroyave
 - Elmar Nöth
 date: '2018-01-01'
